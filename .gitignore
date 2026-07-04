@@ -1,0 +1,25 @@
+# Build output
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Runtime-generated files
+campus.db
+*.csv
+
+# Visual Studio
+.vs/
+*.sln.docstates
+*.vcxproj.user
+
+# IDE
+.vscode/
+.idea/
