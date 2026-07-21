@@ -1,4 +1,4 @@
-# Campus Management System
+# Campus Management System.
 
 A role-based school administration system built in modern C++17 with a SQLite persistence layer — designed and refactored from a single-file prototype into a modular, multi-file architecture using CMake.
 
